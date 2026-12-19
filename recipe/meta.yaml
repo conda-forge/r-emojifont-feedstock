@@ -3,7 +3,7 @@
 
 package:
   name: r-emojifont
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 7787a80da5194cf114a5424950ced0956424e1c05d15fddcf97268bf4afc0f4b
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
